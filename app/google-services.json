@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690274099337",
+    "project_id": "koskaki-86423",
+    "storage_bucket": "koskaki-86423.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690274099337:android:71e863f62d39b2247e6658",
+        "android_client_info": {
+          "package_name": "com.example.koskaki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBnhuJiyAmO23RQ-hVXWvG51UUS05Ocjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
